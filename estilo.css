@@ -1,0 +1,148 @@
+*{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+#principal{
+    width: 45%;
+    margin: auto;
+    padding: 20px;
+    background-image: url(img/fondo.jpg);
+}
+#cabecera{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #0c0c0c;
+}
+#cabecera img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+#cabecera h1{
+    color: #03b8f0;
+    font-size: 28px;
+    background-color: white;
+    text-shadow: 2px 6px 7px grey;
+}
+#yo{
+    padding: 2px 6px;
+    border-radius: 5px;
+    font-size: 10px;
+    float: right;
+    margin-top: 15px;
+    background-color: white;
+}
+#parrafo p{
+    margin: 2px;
+    line-height: 1.3;
+    font-size: 15px;
+}
+#parrafo h3{
+    margin-top: 50px;
+}
+h3{
+    font-size: 17px;
+    display:inline-block;
+    flex-direction: row;
+    justify-content: left;
+    text-align: left;
+    border-bottom: 2px solid rgb(77, 73, 73);
+}
+.html h4{
+    color: white;
+    text-align: center;
+    display: flex;
+    margin: 5px;
+    padding: 5px;
+    background-color: #fa3402;
+}
+.css h4{
+    color: white;
+    text-align: center;
+    display: flex;
+    margin: 5px;
+    padding: 5px;
+    background-color: rgb(0, 136, 214);
+}
+.js h4{
+    color: white;
+    text-align: center;
+    display: flex;
+    margin: 5px;
+    padding: 5px;
+    background-color: rgb(32, 190, 32);
+}
+h4{
+    font-size: 13px;
+}
+#contenido{
+    display: flex;
+    font-size: 14px;
+    width: auto;
+    gap: 0;
+    border: 2px solid black;
+    box-sizing: border-box;
+}
+#contenido p{
+    padding: 3px;
+    margin: 5;
+}
+.html{
+    width: 50%;
+    border: 2px solid grey;
+    margin: 8px;
+    background-color: rgb(241, 223, 223);
+}
+.css{
+    width: 50%;
+    border: 2px solid grey;
+    margin: 8px;
+    background-color: rgb(225, 225, 241);
+}
+.js{
+    width: 50%;
+    border: 2px solid grey;
+    margin: 8px;
+    background-color: rgb(241, 252, 241);
+}
+#contenido img{
+    width: 70px;
+    display: block;
+    margin: 10px auto;
+}
+.contenido{
+    display: flex;
+    font-size: 14px;
+    width: auto;
+    gap: 0;
+    border: 2px solid black;
+    box-sizing: border-box;
+}
+.contenido p{
+    padding: 3px;
+    margin: 5;
+}
+#img img{
+    width: 280px;
+    margin: 0 auto;
+    margin-top: 10px;
+    display: block;
+    box-shadow: 8px 8px rgb(129, 121, 121);
+}
+
+
+#resumen{
+    border-top: 2px solid black;
+    margin-top: 22px;
+    padding-top: 15px;
+}
+#resumen p{
+    background: #f7efef;
+    padding: 15px;
+    margin: 5px;
+    font-size: 12px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 2px 3px 4px black;
+}
